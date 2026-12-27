@@ -38,12 +38,12 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: WebShell-debug-apk
-          path: "WebShell-${GITHUB_REF_NAME}-debug.apk"
+          path: "WebShell-${{ github.ref_name }}-debug.apk"
 
       - name: Attach APK to GitHub Release
         if: startsWith(github.ref, 'refs/tags/v')
         uses: softprops/action-gh-release@v2
         with:
-          name: "WebShell ${GITHUB_REF_NAME}"
+          name: "WebShell ${{ github.ref_name }}"
           generate_release_notes: true
-          files: "WebShell-${GITHUB_REF_NAME}-debug.apk"
+          files: "WebShell-${{ github.ref_name }}-debug.apk"

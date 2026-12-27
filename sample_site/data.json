@@ -1,0 +1,10 @@
+{
+  "app": "WebShell Sample Site",
+  "cors": "enabled",
+  "features": [
+    "ES modules (<script type=\"module\">)",
+    "fetch() & XMLHttpRequest with zero CORS errors",
+    "CSS, fonts, images, WASM, audio/video Range requests",
+    "Live auto-reload when files change on device storage"
+  ]
+}

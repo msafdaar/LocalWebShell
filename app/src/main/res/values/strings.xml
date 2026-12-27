@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">WebShell</string>
+    <string name="setup_title">WebShell</string>
+    <string name="setup_subtitle">Serve any folder of HTML, JS &amp; CSS locally over HTTP with zero CORS issues.</string>
+
+    <string name="step_permission_title">1. Storage Permission</string>
+    <string name="step_permission_desc_r">Grant All Files Access so WebShell can read live edits and linked resources directly from any folder.</string>
+    <string name="step_permission_desc_legacy">Allow storage access so WebShell can read your website folder and its linked files.</string>
+    <string name="grant_permission">Grant Permission</string>
+    <string name="manage_permission">Manage</string>
+    <string name="status_granted">Granted</string>
+    <string name="status_required">Recommended</string>
+
+    <string name="step_folder_title">2. Website Folder</string>
+    <string name="step_folder_desc">Pick the folder that contains your index.html (along with any JS, CSS, images, or JSON files).</string>
+    <string name="choose_folder">Choose Folder</string>
+    <string name="change_folder">Change Folder</string>
+    <string name="launch_site">Launch Site</string>
+    <string name="launch_anyway">Open Folder Anyway</string>
+
+    <string name="sheet_title">WebShell Server</string>
+    <string name="copy_url">Copy</string>
+    <string name="action_reload">Reload</string>
+    <string name="action_home">Home</string>
+    <string name="action_folder">Folder</string>
+
+    <string name="pref_auto_reload">Auto-reload on file changes</string>
+    <string name="pref_auto_reload_sub">Refreshes automatically when files are edited or added</string>
+    <string name="pref_spa_fallback">SPA fallback routing</string>
+    <string name="pref_spa_fallback_sub">Serve index.html for unknown extensionless routes</string>
+    <string name="pref_dir_listing">Directory listing</string>
+    <string name="pref_dir_listing_sub">Browse files when a folder has no index.html</string>
+    <string name="pref_menu_button">Show floating menu button</string>
+    <string name="pref_menu_button_sub">Tip: a 3-finger tap anywhere always opens this menu</string>
+    <string name="pref_keep_screen_on">Keep screen on</string>
+    <string name="pref_keep_screen_on_sub">Prevent display sleep while viewing your site</string>
+
+    <string name="action_permissions">Storage Access</string>
+    <string name="action_reset">Reset Setup</string>
+    <string name="menu_button_cd">Open WebShell menu</string>
+</resources>

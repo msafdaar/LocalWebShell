@@ -1,0 +1,21 @@
+# Gradle files
+.gradle/
+build/
+**/build/
+
+# Local machine SDK path
+local.properties
+
+# Android Studio / IntelliJ
+*.iml
+.idea/
+.DS_Store
+*.log
+
+# Keystores & secrets
+*.jks
+*.keystore
+
+# Generated APKs & bundles
+*.apk
+*.aab

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_primary">#0B1220</color>
+    <color name="bg_card">#131C31</color>
+    <color name="bg_card_elevated">#1B2740</color>
+    <color name="stroke_subtle">#253451</color>
+    <color name="webview_bg">#0B1220</color>
+
+    <color name="text_primary">#F1F5F9</color>
+    <color name="text_secondary">#94A3B8</color>
+    <color name="text_muted">#64748B</color>
+
+    <color name="accent">#38BDF8</color>
+    <color name="accent_dark">#0284C7</color>
+    <color name="accent_soft">#1E3A5F</color>
+    <color name="accent_on">#0B1220</color>
+
+    <color name="success">#4ADE80</color>
+    <color name="success_soft">#123225</color>
+
+    <color name="warning">#FBBF24</color>
+    <color name="warning_soft">#36260E</color>
+
+    <color name="danger">#F87171</color>
+    <color name="danger_soft">#3A1920</color>
+
+    <color name="menu_fab_bg">#CC131C31</color>
+    <color name="menu_fab_stroke">#8038BDF8</color>
+    <color name="menu_fab_icon">#E2E8F0</color>
+
+    <color name="ic_launcher_bg">#0F172A</color>
+</resources>

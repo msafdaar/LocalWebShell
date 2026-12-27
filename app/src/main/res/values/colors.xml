@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Crisp neutral light defaults; dark palette lives in values-night/colors.xml -->
+    <color name="bg_primary">#F8FAFC</color>
+    <color name="bg_card">#FFFFFF</color>
+    <color name="bg_card_elevated">#F1F5F9</color>
+    <color name="stroke_subtle">#E2E8F0</color>
+    <color name="webview_bg">#FFFFFF</color>
+
+    <color name="text_primary">#0F172A</color>
+    <color name="text_secondary">#475569</color>
+    <color name="text_muted">#64748B</color>
+
+    <color name="accent">#0284C7</color>
+    <color name="accent_dark">#0369A1</color>
+    <color name="accent_soft">#E0F2FE</color>
+    <color name="accent_on">#FFFFFF</color>
+
+    <color name="success">#15803D</color>
+    <color name="success_soft">#DCFCE7</color>
+
+    <color name="warning">#B45309</color>
+    <color name="warning_soft">#FEF3C7</color>
+
+    <color name="danger">#DC2626</color>
+    <color name="danger_soft">#FEE2E2</color>
+
+    <color name="menu_fab_bg">#CCFFFFFF</color>
+    <color name="menu_fab_stroke">#800284C7</color>
+    <color name="menu_fab_icon">#0F172A</color>
+
+    <color name="ic_launcher_bg">#0F172A</color>
+</resources>

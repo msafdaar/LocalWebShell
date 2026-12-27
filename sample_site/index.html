@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8fafc" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0b1220" media="(prefers-color-scheme: dark)">
+  <title>WebShell Sample Site</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main class="card">
+    <span class="pill">Serving via local HTTP</span>
+    <h1>WebShell is working!</h1>
+    <p class="subtitle">
+      Edit <code>index.html</code>, <code>style.css</code>, <code>app.js</code>, or <code>data.json</code>
+      on your device storage — changes appear automatically.
+    </p>
+
+    <div class="grid">
+      <div class="stat">
+        <div class="label">Origin</div>
+        <div class="value" id="origin">—</div>
+      </div>
+      <div class="stat">
+        <div class="label">ES Module JS</div>
+        <div class="value" id="moduleStatus">Checking…</div>
+      </div>
+      <div class="stat">
+        <div class="label">fetch('./data.json')</div>
+        <div class="value" id="fetchStatus">Checking…</div>
+      </div>
+      <div class="stat">
+        <div class="label">localStorage counter</div>
+        <div class="value" id="counter">0</div>
+      </div>
+    </div>
+
+    <div class="actions">
+      <button id="btnInc">Increment Counter</button>
+      <button class="secondary" id="btnReload">Reload</button>
+    </div>
+
+    <pre id="jsonPreview">Loading JSON…</pre>
+  </main>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
